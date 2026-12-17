@@ -1,0 +1,7 @@
+{
+  "name": "Tiny KVM AOSP",
+  "build": { "dockerfile": "Dockerfile" },
+  "hostRequirements": { "cpus": 4, "memory": "16gb", "storage": "32gb" },
+  "features": { "ghcr.io/devcontainers/features/sshd:1": { "version": "latest" } },
+  "runArgs": ["--privileged", "--device=/dev/kvm"]
+}
